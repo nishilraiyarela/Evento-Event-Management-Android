@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_Events"
+            android:icon="@drawable/event_vector_asset_new"
+            android:title="Events" />
+        <item
+            android:id="@+id/nav_Venue"
+            android:icon="@drawable/venue_vector_asset"
+            android:title="Venue" />
+        <item
+            android:id="@+id/nav_FoodItems"
+            android:icon="@drawable/food_vector_asset"
+            android:title="Food Items" />
+        <item
+            android:id="@+id/nav_Equipments"
+            android:icon="@drawable/equipments_vector_asset"
+            android:title="Equipments" />
+    </group>
+
+    <item android:title="Booking">
+        <menu>
+            <item
+                android:id="@+id/nav_BookEvent"
+                android:icon="@drawable/bookevent_vector_asset"
+                android:title="Book Event" />
+            <item
+                android:id="@+id/nav_CancelEvent"
+                android:icon="@drawable/cancelevent_vector_asset"
+                android:title="Cancel Event" />
+            <item
+                android:id="@+id/nav_exit"
+                android:icon="@drawable/exit_vector_asset"
+                android:title="Exit" />
+        </menu>
+    </item>
+
+</menu>

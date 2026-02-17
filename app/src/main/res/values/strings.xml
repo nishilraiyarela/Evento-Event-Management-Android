@@ -1,0 +1,94 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">EVENTO</string>
+    <string name="title_activity_login">Sign in</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password (optional)</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">This password is too short</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="City">City</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="permission_rationale">"Contacts permissions are needed for providing email
+        completions."
+    </string>
+    <string name="Password">Password</string>
+    <string name="welcome">Welcome</string>
+    <string name="to">To</string>
+    <string name="evento">EVENTO</string>
+
+    <string-array name="city_names">
+        <item>--Select--</item>
+        <item>Anand</item>
+        <item>Vallabh Vidhyanagar</item>
+        <item>Lambhvel</item>
+        <item>Bakrol</item>
+    </string-array>
+
+
+    //book event page spinners
+
+    <string-array name="event_type">
+        <item>--Select--</item>
+        <item>Birthday</item>
+        <item>Music Concert</item>
+        <item>Wedding</item>
+        <item>Meeting</item>
+        <item>Seminar</item>
+        <item>Conference</item>
+        <item>Festival Gatherings</item>
+        <item>Engagement</item>
+    </string-array>
+
+    <string-array name="Service_names">
+        <item>--Select--</item>
+        <item>Pandit</item>
+        <item>Decorator</item>
+        <item>Caterers</item>
+        <item>Technician</item>
+        <item>Music Band</item>
+        <item>Host</item>
+    </string-array>
+
+    <string-array name="event_status">
+        <item>--Select--</item>
+        <item>Pending</item>
+        <item>Booked</item>
+    </string-array>
+
+    <string-array name="NoOfGuest">
+        <item>0-100</item>
+        <item>100-199</item>
+        <item>200-499</item>
+        <item>500-999</item>
+        <item>1000-1999</item>
+        <item>2000+</item>
+    </string-array>
+
+    <string-array name="venue_type">
+        <item>Hard Rock Cafe</item>
+        <item>Cafe Exotica</item>
+        <item>The Grand Hotel</item>
+        <item>City Point</item>
+        <item>Shivshanti Resort</item>
+        <item>Bluehole</item>
+        <item>Townhall</item>
+        <item>Madhuban Resort</item>
+        <item>Paradise Lake</item>
+        <item>Silverstar Hotel</item>
+    </string-array>
+
+    <string name="para" tools:ignore="StringEscaping">Excellent service and designer weddings are what EVENTO are specialized for. Taking time in their client consultations, EVENTO is careful to see that a particular theme, color scheme and style is coordinated and carried through out a wedding event. Our Vast experience in theme styling - any type of venue, will assure you that whatever the event, the ambience will be felt by all and will be remembered long after celebrations. Every place, every moment has its own glory. Memories play a huge role of making the particular moment long. Weddings Are no Exceptions. Underlined with excellence and dedication to individuals, elegance and detailing’s, EVENTO is known Events Management firm who connects people with their dreams. With our unique range of Agencies and logistics we are exclusive comprehensive and encompassing a broad spectrum of style. Care and attention is taken to ensure that your event matches your personal fairytale expectations. We believe in making your planning for your event as stress free as possible. EVENTO will take your headache walk you through the designs steps, from your original concepts to the actual event. Taking care to accommodations requests and also guiding you to best agencies that makes the best event ever. To provide the service and personal attention your event deserves we cannot stress more. EVENTO established in the various events like Entertainment shows, Weddings, Corporate Events, Theme Parties, Exhibitions, Product launches etc. With the best architects and event coordinators. Out Experienced staff is dedicated to detailed execution logistical planning, cutting edge ideas in support of event concept and become a reality while enhancing your individual corporate image.  We believe simplicity in perfections. And follow two steps  1. Simply Smooth, 2. Simply Bliss</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="title_activity_sub_menu_drawer">SubMenu_drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="title_activity_drawer__event">Drawer_Event</string>
+
+</resources>

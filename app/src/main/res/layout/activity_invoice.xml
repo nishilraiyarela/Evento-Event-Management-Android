@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/bill"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".invoice">
+
+    <TextView
+        android:id="@+id/event_type"
+        android:layout_width="204dp"
+        android:layout_height="30dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="175dp"
+        android:layout_marginTop="254dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/event_venueRate"
+        android:layout_width="204dp"
+        android:layout_height="30dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="434dp"
+        android:text="Event Venue Rates +"
+        android:textColor="#000"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/event_foodRate"
+        android:layout_width="204dp"
+        android:layout_height="30dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="46dp"
+        android:layout_marginTop="491dp"
+        android:text="Food Item Rates +"
+        android:textColor="#000"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/event_eqRate"
+        android:layout_width="204dp"
+        android:layout_height="30dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="43dp"
+        android:layout_marginTop="546dp"
+        android:text="Equipment Rates"
+        android:textColor="#000"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/textView30"
+        android:layout_width="101dp"
+        android:layout_height="34dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="305dp"
+        android:layout_marginTop="587dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/edttoken"
+        android:layout_width="101dp"
+        android:layout_height="34dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="179dp"
+        android:layout_marginTop="676dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/equipmentRates"
+        android:layout_width="87dp"
+        android:layout_height="32dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="313dp"
+        android:layout_marginTop="536dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/foodItemRates"
+        android:layout_width="92dp"
+        android:layout_height="32dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="314dp"
+        android:layout_marginTop="485dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/venueRates"
+        android:layout_width="92dp"
+        android:layout_height="33dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="309dp"
+        android:layout_marginTop="432dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/event_venue"
+        android:layout_width="204dp"
+        android:layout_height="30dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="165dp"
+        android:layout_marginTop="298dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/event_date"
+        android:layout_width="204dp"
+        android:layout_height="30dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="163dp"
+        android:layout_marginTop="340dp"
+        android:text="TextView" />
+
+</RelativeLayout>
